@@ -22,10 +22,12 @@ If provided with a list of functions, an LLM can provide parameters to execute f
 # ReAct Agent
 Building upon function calling, a ReAct Agent accepts a user query, breaks down what the request is asking for, then utilizes various tools and APIs to form an observation that then gets reported back to a user.
 
-Do note, because the LLM is gathering data externally, it will take longer but like yield more useful results than relying on a single shot answer from the training dataset of the LLM.
+Do note, because the LLM is gathering data externally, it will takely longer but like yield more useful results than relying on a single shot answer from the training dataset of the LLM.
 
 An example of how this might work is for example:
 * An agent has access to a weather forecast service API and a tool than converts between deg F and deg C.
 * A user asks what the weather is like in Houston, TX
 
 First, the LLM queries the weather in Houston from the forecast API. It reports the weather in deg C. Because the LLM knows the user is asking for the forecast in Houston, which in the USA is using the deg F temperature unit, it passes the result from the forecast API into the temperature conversion tool, which finally reports the temperature in deg F. This report is then passed on to the user, completing the query.
+
+ReAct agents follow a loop of Thought -> Action -> Pause -> Observation

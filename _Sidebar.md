@@ -1,1 +1,1 @@
-Temp
+This set of notes details core concepts gained from the AI Agents with LangChain and LangGraph course offering by Udacity.

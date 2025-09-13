@@ -38,3 +38,40 @@ To keep designs modular and increase the efficiency/effectivity of an agentic sy
 This would be similar to how in say a software development team, you might have a database dev, a front-end dev, a backend dev, testers, etc.
 
 An overall `coordination agent` is connected to several `peer agents`. The coordination agent understands the function and use-case for each peer agent, and passes specific chunks of each task to them. The peer agents themselves are also ReAct agents, and break down their specific task into a result which then gets fed back to the coordination agent to finally resolve the user's query.
+
+# Frameworks
+Much like how in Python itself, packages exist to help you accomplish a variety of common task without re-coding the wheel, `frameworks` exist in the agentic design landscape to help simplify much of the process and get started quicker.
+
+Examples of frameworks are `LangChain` and `AutogenAI`, to name a few
+
+## LangChain
+LangChain:
+- Simplifies app creation
+- Is easy to integrate
+- Allows chaining of components with ease
+
+## AutogenAI
+AutogenAI:
+- Is a versatile framework
+- Has intuitive workflows
+- Supports various tools
+
+## CrewAI
+CrewAI:
+- Facilitates the collaboration of role-based AI agents
+- Is ideal for sophisticated multi-agent systems
+- Has flexible task management
+- Has autonomous delegation
+- Has customizable tools
+
+## LangGraph
+LangGraph:
+- Is an open-source framework
+- Treats workflows as graphs
+- Has fine-grained control over flow and state of apps
+
+## PydanticAI
+Pydantic:
+- Is a data validation and settings management library for Python
+- Leverages its libraries to build AI agents
+- Control flow and agent composition done within vanilla Python

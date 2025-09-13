@@ -31,3 +31,10 @@ An example of how this might work is for example:
 First, the LLM queries the weather in Houston from the forecast API. It reports the weather in deg C. Because the LLM knows the user is asking for the forecast in Houston, which in the USA is using the deg F temperature unit, it passes the result from the forecast API into the temperature conversion tool, which finally reports the temperature in deg F. This report is then passed on to the user, completing the query.
 
 ReAct agents follow a loop of Thought -> Action -> Pause -> Observation
+
+## Multi-Agent Interaction
+To keep designs modular and increase the efficiency/effectivity of an agentic system in performing many specific tasks, it is a good idea to break out functions between different agents that specialize in different actions instead of programming one singular agent to do everything. 
+
+This would be similar to how in say a software development team, you might have a database dev, a front-end dev, a backend dev, testers, etc.
+
+An overall `coordination agent` is connected to several `peer agents`. The coordination agent understands the function and use-case for each peer agent, and passes specific chunks of each task to them. The peer agents themselves are also ReAct agents, and break down their specific task into a result which then gets fed back to the coordination agent to finally resolve the user's query.

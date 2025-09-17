@@ -12,3 +12,10 @@ The memory layer is usually how we get an LLM to remember its conversation histo
 Recall that a `system message` is the core directive of a given agent. It is like God telling the LLM "your purpose is this". However, even when modifying temperature and Top-P to be as low as possible, short of giving an extremely detailed and stringent system message, an agent may not give you the exact format of responses you're envisioning--how do we address this?
 
 `Few-Shot Prompting` is the technique of modifying the message history of an agent or providing it an *example dataset* of how interactions should be structured and phrased. It's a simple but powerful method of tailoring agent interaction and responses, but do note that the larger the example dataset, the more tokens and longer execution the agent's responses will take.
+
+# Streaming
+One of the cornerstone of modern AI applications is streaming output. Recall that ChatGPT "generates" the text it creates right in front of you, similar to how Netflix streams a show instead of buffering the whole video or how Spotify streams a song directly to your headphones without downloading the whole thing.
+
+LangChain makes it easy to stream through the `Runnable` interface. The `stream()` and `astream()` methods make it seamless to a/synchronously stream depending on whether your workflow is blocking or non-blocking, providing streaming chunks to an iterator that can then be displayed through a GUI for users to look at or even inform an early stop action.
+
+In general, streaming helps real-time interaction occur and noticeably reduces latency.
